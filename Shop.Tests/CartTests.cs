@@ -11,5 +11,14 @@ public sealed class CartTests
         cart.Add(2, 80m);
         cart.Remove(1);
         Assert.Equal(80m, cart.Total);
+        [Fact]
+        public void Remove_LastItem_LeavesZero()
+        {
+            var cart = new Cart();
+            cart.Add(1, 120m);
+            cart.Remove(1);
+            Assert.Equal(0m, cart.Total);
+        }
+
     }
 }
