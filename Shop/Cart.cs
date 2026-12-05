@@ -14,6 +14,10 @@ public sealed class Cart
 
     public void Remove(int id)
     {
-        items.Remove(id);
+        if (items.Remove(id))
+        {
+            Total = items.Values.Sum();
+        }
     }
+
 }
