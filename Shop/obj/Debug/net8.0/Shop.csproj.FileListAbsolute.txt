@@ -1,0 +1,11 @@
+C:\Users\Student\CartReview\Shop\bin\Debug\net8.0\Shop.deps.json
+C:\Users\Student\CartReview\Shop\bin\Debug\net8.0\Shop.dll
+C:\Users\Student\CartReview\Shop\bin\Debug\net8.0\Shop.pdb
+C:\Users\Student\CartReview\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\CartReview\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+C:\Users\Student\CartReview\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+C:\Users\Student\CartReview\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+C:\Users\Student\CartReview\Shop\obj\Debug\net8.0\Shop.dll
+C:\Users\Student\CartReview\Shop\obj\Debug\net8.0\refint\Shop.dll
+C:\Users\Student\CartReview\Shop\obj\Debug\net8.0\Shop.pdb
+C:\Users\Student\CartReview\Shop\obj\Debug\net8.0\ref\Shop.dll
